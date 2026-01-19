@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #4f5b93, #0b1220);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+
+.app {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 20px;
+    width: 90%;
+    max-width: 1200px;
+    background: rgba(255,255,255,0.06);
+    backdrop-filter: blur(20px);
+    border-radius: 20px;
+    padding: 20px;
+}
+
+/* Player */
+.player {
+    text-align: center;
+}
+
+.cover {
+    width: 100%;
+    border-radius: 20px;
+    margin-bottom: 15px;
+}
+
+.player h2 {
+    margin-top: 10px;
+}
+
+.player p {
+    color: #cbd5e1;
+    margin-bottom: 15px;
+}
+
+.progress,
+.volume {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.8rem;
+}
+
+input[type="range"] {
+    flex: 1;
+}
+
+.controls {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.controls button {
+  font-size: 20px;
+  margin: 10px;
+  padding: 10px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.play {
+    background: #fff;
+    border: none;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    color: #333;
+    font-size: 1.2rem;
+}
+
+/* Playlist */
+.playlist {
+    background: rgba(255,255,255,0.04);
+    padding: 15px;
+    border-radius: 16px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.playlist ul {
+    list-style: none;
+}
+
+.playlist li {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    cursor: pointer;
+}
+
+.playlist li.active {
+    color: #22c55e;
+}
+
+/* Bottom */
+.bottom {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.lyrics,
+.up-next {
+  background: rgba(255,255,255,0.04);
+  padding: 15px;
+  border-radius: 16px;
+}
+
+.next-track {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.next-track img {
+  width: 50px;
+  border-radius: 8px;
+}

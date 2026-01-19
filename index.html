@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player UI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script src="https://kit.fontawesome.com/YOUR_KIT_ID.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <div class="app">
+
+        <!-- Left Player -->
+        <div class="player">
+            <img src="./img/1768099260628.jpg" class="cover" alt="cover">
+
+            <h2>Holy Ghost</h2>
+            <p>Omah Lay</p>
+
+            <div class="progress">
+                <span>1:24</span>
+                <input type="range">
+                <span>3:45</span>
+            </div>
+
+            <div class="controls">
+                <i class="fa-solid fa-shuffle"></i>
+                <button id="prev"><i class="fa-solid fa-backward"></i></button>
+                <button class="play"><i class="fa-solid fa-pause"></i></button>
+                <button id="next"><i class="fa-solid fa-forward"></i> </button>
+                <i class="fa-solid fa-repeat"></i>
+            </div>
+
+            <div class="volume">
+                <i class="fa-solid fa-volume-low"></i>
+                <input type="range">
+                <i class="fa-solid fa-volume-high"></i>
+            </div>
+
+            <div class="playlist-select"></br>
+                <span>PLAYING FROM PLAYLIST</span></br>
+                <select>
+                    <option>Top Hits 2024</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Right Section -->
+        <div class="right">
+
+            <!-- Playlist -->
+            <div class="playlist">
+                <div class="header">
+                    <h3>Playlist</h3>
+                    <i class="fa-solid fa-gear"></i>
+                </div>
+
+                <ul>
+                <li class="active">Holy Ghost <span>3:45</span></li>
+                <li>Free My Mind <span>4:12</span></li>
+                <li>Understand <span>2:56</span></li>
+                <li>Bad Influence <span>2:58</span></li>
+                <li>Bend You <span>2:31</span></li>
+                <li>Godly <span>3:34</span></li>
+                <li>Lo Lo <span>3:52</span></li>
+                <li> With You <span>2:16</span></li>
+                <li>Soso <span>3:03</span></li>
+                </ul>
+            </div>
+
+            <!-- Bottom Panels -->
+            <div class="bottom">
+                <div class="lyrics">
+                    <h4>Lyrics</h4>
+                    <p>Holy Ghost fire Supernatural Boost my confidence<br> My cocaina My heart Desire Give me nothing else<br> I no dey tire Cause you give me ginger For the die minute<br> You're my true lover My mami Water Give me happiness</p>
+                </div>
+
+                <div class="up-next">
+                    <h4>Up Next</h4>
+                </br></br>
+                    <div class="next-track">
+                        <img src="./img/1768099330400.jpg">
+                        <div>
+                            <h5>Free My Mind</h5>
+                            <p>Omah Lay</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
